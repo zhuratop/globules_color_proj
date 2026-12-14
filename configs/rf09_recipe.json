@@ -1,0 +1,24 @@
+{
+  "seed": 42,
+  "protocol": "frozen_nested",
+  "recipe": {
+    "mask": false,
+    "bins": 8,
+    "grid": 8,
+    "filters": [
+      {
+        "filter": "luma_stretch",
+        "lower": 2,
+        "upper": 98,
+        "blend": 0.35
+      }
+    ]
+  },
+  "name": "RF09 feature recipe on subclass data",
+  "models": [
+    "rf09"
+  ],
+  "variants": {
+    "full_frame": {}
+  }
+}

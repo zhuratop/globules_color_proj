@@ -1,0 +1,391 @@
+{
+  "resnet18_final": {
+    "family": "neural",
+    "backbone": "ResNet18",
+    "trial": 9,
+    "epochs": 28,
+    "params": {
+      "learning_rate": 0.0011140347907052292,
+      "weight_decay": 0.001156133625044709,
+      "dropout": 0.4545211179238094,
+      "width": 64,
+      "freeze": "frozen"
+    }
+  },
+  "catboost_tpe": {
+    "family": "catboost_tpe",
+    "trial": 22,
+    "params": {
+      "depth": 6,
+      "learning_rate": 0.014660176504603445,
+      "l2_leaf_reg": 5.84473068355218,
+      "rsm": 0.7639219659364948,
+      "random_strength": 0.9752559073237578,
+      "bagging_temperature": 0.03527215768747177
+    },
+    "trees": 200
+  },
+  "xgboost": {
+    "family": "xgb_depthwise",
+    "trial": 26,
+    "params": {
+      "learning_rate": 0.04232915287074217,
+      "min_child_weight": 1.0310016859462179,
+      "subsample": 0.7819343540272017,
+      "colsample_bytree": 0.9482456583123704,
+      "reg_alpha": 0.12145302818722933,
+      "reg_lambda": 0.5984276658462532,
+      "gamma": 0.18234716734000922,
+      "max_depth": 5
+    },
+    "trees": 60
+  },
+  "random_forest": {
+    "family": "random_forest",
+    "trial": 19,
+    "params": {
+      "max_depth": null,
+      "min_samples_leaf": 5,
+      "max_features": 0.17252476143624473,
+      "bootstrap": false,
+      "criterion": "entropy"
+    },
+    "trees": 144
+  },
+  "extra_trees": {
+    "family": "extra_trees",
+    "trial": 10,
+    "params": {
+      "max_depth": 12,
+      "min_samples_leaf": 2,
+      "max_features": 0.8441192524044592,
+      "bootstrap": false,
+      "criterion": "gini"
+    },
+    "trees": 144
+  },
+  "svm_rbf": {
+    "family": "svm_rbf",
+    "trial": 15,
+    "params": {
+      "C": 0.1618619948976833,
+      "feature_set": "all",
+      "gamma": 0.009765068537504166
+    },
+    "trees": null
+  },
+  "elastic_logistic": {
+    "family": "elastic_logistic",
+    "trial": 24,
+    "params": {
+      "C": 1.5029925551602763,
+      "feature_set": "all",
+      "l1_ratio": 0.7729212025273936
+    },
+    "trees": null
+  },
+  "rf09": {
+    "family": "random_forest",
+    "trial": 9,
+    "params": {
+      "max_depth": null,
+      "min_samples_leaf": 3,
+      "max_features": 0.3470751863830988,
+      "bootstrap": true,
+      "criterion": "entropy",
+      "max_samples": 0.6154900799844731
+    },
+    "trees": 144
+  },
+  "xgboost82": {
+    "family": "xgb_lossguide",
+    "trial": 82,
+    "params": {
+      "max_leaves": 16,
+      "learning_rate": 0.10045328575352676,
+      "min_child_weight": 1.4790549282770942,
+      "subsample": 0.5985139119924061,
+      "colsample_bytree": 0.7265377174657618,
+      "reg_alpha": 0.01693881067216386,
+      "reg_lambda": 0.05051308393610812,
+      "gamma": 0.1597891601375035,
+      "max_bin": 256
+    },
+    "trees": 24
+  },
+  "resnet18_1": {
+    "family": "neural",
+    "backbone": "ResNet18",
+    "params": {
+      "width": 32,
+      "dropout": 0.25,
+      "learning_rate": 0.001,
+      "weight_decay": 0.006
+    },
+    "epochs": 28
+  },
+  "resnet18_2": {
+    "family": "neural",
+    "backbone": "ResNet18",
+    "params": {
+      "width": 64,
+      "dropout": 0.3,
+      "learning_rate": 0.001,
+      "weight_decay": 0.01
+    },
+    "epochs": 28
+  },
+  "resnet18_3": {
+    "family": "neural",
+    "backbone": "ResNet18",
+    "params": {
+      "width": 128,
+      "dropout": 0.4,
+      "learning_rate": 0.0005,
+      "weight_decay": 0.02
+    },
+    "epochs": 28
+  },
+  "resnet18_4": {
+    "family": "neural",
+    "backbone": "ResNet18",
+    "params": {
+      "width": 64,
+      "dropout": 0.45,
+      "learning_rate": 0.002,
+      "weight_decay": 0.02
+    },
+    "epochs": 28
+  },
+  "resnet18_5": {
+    "family": "neural",
+    "backbone": "ResNet18",
+    "params": {
+      "width": 32,
+      "dropout": 0.15,
+      "learning_rate": 0.0005,
+      "weight_decay": 0.002
+    },
+    "epochs": 28
+  },
+  "resnet34_1": {
+    "family": "neural",
+    "backbone": "ResNet34",
+    "params": {
+      "width": 32,
+      "dropout": 0.25,
+      "learning_rate": 0.001,
+      "weight_decay": 0.006
+    },
+    "epochs": 28
+  },
+  "resnet34_2": {
+    "family": "neural",
+    "backbone": "ResNet34",
+    "params": {
+      "width": 64,
+      "dropout": 0.3,
+      "learning_rate": 0.001,
+      "weight_decay": 0.01
+    },
+    "epochs": 28
+  },
+  "resnet34_3": {
+    "family": "neural",
+    "backbone": "ResNet34",
+    "params": {
+      "width": 128,
+      "dropout": 0.4,
+      "learning_rate": 0.0005,
+      "weight_decay": 0.02
+    },
+    "epochs": 28
+  },
+  "resnet34_4": {
+    "family": "neural",
+    "backbone": "ResNet34",
+    "params": {
+      "width": 64,
+      "dropout": 0.45,
+      "learning_rate": 0.002,
+      "weight_decay": 0.02
+    },
+    "epochs": 28
+  },
+  "resnet34_5": {
+    "family": "neural",
+    "backbone": "ResNet34",
+    "params": {
+      "width": 32,
+      "dropout": 0.15,
+      "learning_rate": 0.0005,
+      "weight_decay": 0.002
+    },
+    "epochs": 28
+  },
+  "densenet121_1": {
+    "family": "neural",
+    "backbone": "DenseNet121",
+    "params": {
+      "width": 32,
+      "dropout": 0.25,
+      "learning_rate": 0.001,
+      "weight_decay": 0.006
+    },
+    "epochs": 28
+  },
+  "densenet121_2": {
+    "family": "neural",
+    "backbone": "DenseNet121",
+    "params": {
+      "width": 64,
+      "dropout": 0.3,
+      "learning_rate": 0.001,
+      "weight_decay": 0.01
+    },
+    "epochs": 28
+  },
+  "densenet121_3": {
+    "family": "neural",
+    "backbone": "DenseNet121",
+    "params": {
+      "width": 128,
+      "dropout": 0.4,
+      "learning_rate": 0.0005,
+      "weight_decay": 0.02
+    },
+    "epochs": 28
+  },
+  "densenet121_4": {
+    "family": "neural",
+    "backbone": "DenseNet121",
+    "params": {
+      "width": 64,
+      "dropout": 0.45,
+      "learning_rate": 0.002,
+      "weight_decay": 0.02
+    },
+    "epochs": 28
+  },
+  "densenet121_5": {
+    "family": "neural",
+    "backbone": "DenseNet121",
+    "params": {
+      "width": 32,
+      "dropout": 0.15,
+      "learning_rate": 0.0005,
+      "weight_decay": 0.002
+    },
+    "epochs": 28
+  },
+  "efficientnet-b0_1": {
+    "family": "neural",
+    "backbone": "EfficientNet-B0",
+    "params": {
+      "width": 32,
+      "dropout": 0.25,
+      "learning_rate": 0.001,
+      "weight_decay": 0.006
+    },
+    "epochs": 28
+  },
+  "efficientnet-b0_2": {
+    "family": "neural",
+    "backbone": "EfficientNet-B0",
+    "params": {
+      "width": 64,
+      "dropout": 0.3,
+      "learning_rate": 0.001,
+      "weight_decay": 0.01
+    },
+    "epochs": 28
+  },
+  "efficientnet-b0_3": {
+    "family": "neural",
+    "backbone": "EfficientNet-B0",
+    "params": {
+      "width": 128,
+      "dropout": 0.4,
+      "learning_rate": 0.0005,
+      "weight_decay": 0.02
+    },
+    "epochs": 28
+  },
+  "efficientnet-b0_4": {
+    "family": "neural",
+    "backbone": "EfficientNet-B0",
+    "params": {
+      "width": 64,
+      "dropout": 0.45,
+      "learning_rate": 0.002,
+      "weight_decay": 0.02
+    },
+    "epochs": 28
+  },
+  "efficientnet-b0_5": {
+    "family": "neural",
+    "backbone": "EfficientNet-B0",
+    "params": {
+      "width": 32,
+      "dropout": 0.15,
+      "learning_rate": 0.0005,
+      "weight_decay": 0.002
+    },
+    "epochs": 28
+  },
+  "mobilenetv3-large_1": {
+    "family": "neural",
+    "backbone": "MobileNetV3-Large",
+    "params": {
+      "width": 32,
+      "dropout": 0.25,
+      "learning_rate": 0.001,
+      "weight_decay": 0.006
+    },
+    "epochs": 28
+  },
+  "mobilenetv3-large_2": {
+    "family": "neural",
+    "backbone": "MobileNetV3-Large",
+    "params": {
+      "width": 64,
+      "dropout": 0.3,
+      "learning_rate": 0.001,
+      "weight_decay": 0.01
+    },
+    "epochs": 28
+  },
+  "mobilenetv3-large_3": {
+    "family": "neural",
+    "backbone": "MobileNetV3-Large",
+    "params": {
+      "width": 128,
+      "dropout": 0.4,
+      "learning_rate": 0.0005,
+      "weight_decay": 0.02
+    },
+    "epochs": 28
+  },
+  "mobilenetv3-large_4": {
+    "family": "neural",
+    "backbone": "MobileNetV3-Large",
+    "params": {
+      "width": 64,
+      "dropout": 0.45,
+      "learning_rate": 0.002,
+      "weight_decay": 0.02
+    },
+    "epochs": 28
+  },
+  "mobilenetv3-large_5": {
+    "family": "neural",
+    "backbone": "MobileNetV3-Large",
+    "params": {
+      "width": 32,
+      "dropout": 0.15,
+      "learning_rate": 0.0005,
+      "weight_decay": 0.002
+    },
+    "epochs": 28
+  }
+}

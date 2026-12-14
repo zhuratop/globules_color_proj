@@ -1,0 +1,19 @@
+{
+  "name": "Итоговая ResNet18 №9 — CLAHE и 42 признака Lab",
+  "seed": 42,
+  "final_seed": 43,
+  "data": "data/reviewed_3_0",
+  "protocol": "saved_nested",
+  "require_masks": false,
+  "recipe": {
+    "mask": false,
+    "shared_frame": true,
+    "space": "lab",
+    "max_side": 768,
+    "bins": 8,
+    "grid": 8,
+    "filters": [{"filter": "clahe", "clip_limit": 1.5, "tiles": 8}]
+  },
+  "variants": {"full_clahe": {}},
+  "models": ["resnet18_final"]
+}

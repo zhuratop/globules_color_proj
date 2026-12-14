@@ -1,0 +1,24 @@
+{
+  "seed": 42,
+  "protocol": "frozen_nested",
+  "recipe": {
+    "mask": true,
+    "space": "lab",
+    "bins": 16,
+    "grid": 16,
+    "filters": []
+  },
+  "name": "Optuna TPE model search",
+  "models": [
+    "catboost_tpe",
+    "xgboost",
+    "random_forest",
+    "extra_trees",
+    "svm_rbf",
+    "elastic_logistic"
+  ],
+  "trials": 30,
+  "variants": {
+    "lab16_grid16": {}
+  }
+}

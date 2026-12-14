@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.venv/
+.ultralytics/
+.ipynb_checkpoints/
+/data/*
+!/data/DATASET.md
+!/data/reviewed_3_0/
+/data/reviewed_3_0/*
+!/data/reviewed_3_0/DATASET.md
+/models/backbones/
+/models/reference/
+/models/mask_builder_yolo.pt
+/reports/
+.env

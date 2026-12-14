@@ -1,0 +1,43 @@
+{
+  "seed": 42,
+  "protocol": "frozen_holdout",
+  "recipe": {
+    "mask": true,
+    "space": "lab",
+    "bins": 16,
+    "grid": 16,
+    "filters": []
+  },
+  "name": "Five neural backbones",
+  "models": [
+    "resnet18_1",
+    "resnet18_2",
+    "resnet18_3",
+    "resnet18_4",
+    "resnet18_5",
+    "resnet34_1",
+    "resnet34_2",
+    "resnet34_3",
+    "resnet34_4",
+    "resnet34_5",
+    "densenet121_1",
+    "densenet121_2",
+    "densenet121_3",
+    "densenet121_4",
+    "densenet121_5",
+    "efficientnet-b0_1",
+    "efficientnet-b0_2",
+    "efficientnet-b0_3",
+    "efficientnet-b0_4",
+    "efficientnet-b0_5",
+    "mobilenetv3-large_1",
+    "mobilenetv3-large_2",
+    "mobilenetv3-large_3",
+    "mobilenetv3-large_4",
+    "mobilenetv3-large_5",
+    "catboost_tpe"
+  ],
+  "variants": {
+    "lab16_grid16": {}
+  }
+}

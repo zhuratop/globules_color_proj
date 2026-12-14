@@ -1,0 +1,33 @@
+{
+  "seed": 42,
+  "protocol": "frozen_nested",
+  "recipe": {
+    "mask": true,
+    "space": "lab",
+    "bins": 16,
+    "grid": 16,
+    "filters": []
+  },
+  "name": "Mask x model",
+  "models": [
+    "catboost_tpe",
+    "xgboost",
+    "random_forest",
+    "extra_trees",
+    "svm_rbf",
+    "elastic_logistic",
+    "resnet18_1",
+    "resnet34_3",
+    "densenet121_2",
+    "efficientnet-b0_1",
+    "mobilenetv3-large_1"
+  ],
+  "variants": {
+    "full": {
+      "mask": false
+    },
+    "mask": {
+      "mask": true
+    }
+  }
+}

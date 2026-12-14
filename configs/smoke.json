@@ -1,0 +1,24 @@
+{
+  "seed": 42,
+  "protocol": "frozen_holdout",
+  "recipe": {
+    "mask": true,
+    "bins": 16,
+    "grid": 16,
+    "filters": []
+  },
+  "name": "Smoke test: RF, ResNet18 and masks",
+  "models": [
+    "random_forest",
+    "resnet18_1"
+  ],
+  "variants": {
+    "full": {
+      "mask": false
+    },
+    "mask": {
+      "mask": true
+    }
+  },
+  "permutations": 1000
+}

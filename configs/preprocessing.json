@@ -1,0 +1,54 @@
+{
+  "seed": 42,
+  "protocol": "frozen_nested",
+  "recipe": {
+    "mask": false,
+    "space": "lab",
+    "bins": 16,
+    "grid": 16,
+    "filters": [],
+    "feature_set": "raw"
+  },
+  "name": "Preprocessing ablation",
+  "models": [
+    "xgboost82"
+  ],
+  "variants": {
+    "original": {},
+    "luma_stretch": {
+      "filters": [
+        {
+          "filter": "luma_stretch"
+        }
+      ]
+    },
+    "clahe": {
+      "filters": [
+        {
+          "filter": "clahe",
+          "clip_limit": 1.5
+        }
+      ]
+    },
+    "median_shift": {
+      "lighting": "median_shift"
+    },
+    "shading": {
+      "lighting": "shading"
+    },
+    "bilateral_clahe": {
+      "filters": [
+        {
+          "filter": "bilateral",
+          "diameter": 5,
+          "sigma_color": 25,
+          "sigma_space": 3
+        },
+        {
+          "filter": "clahe",
+          "clip_limit": 1.5
+        }
+      ]
+    }
+  }
+}

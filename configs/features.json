@@ -1,0 +1,70 @@
+{
+  "seed": 42,
+  "protocol": "frozen_nested",
+  "recipe": {
+    "mask": false,
+    "space": "lab",
+    "bins": 16,
+    "grid": 16,
+    "filters": []
+  },
+  "name": "Color feature ablation",
+  "models": [
+    "xgboost82"
+  ],
+  "variants": {
+    "lab_stats": {
+      "bins": 0,
+      "grid": 0
+    },
+    "rgb_stats": {
+      "space": "rgb",
+      "bins": 0,
+      "grid": 0
+    },
+    "hist_8": {
+      "bins": 8,
+      "grid": 0
+    },
+    "hist_16": {
+      "bins": 16,
+      "grid": 0
+    },
+    "hist_32": {
+      "bins": 32,
+      "grid": 0
+    },
+    "local_8": {
+      "bins": 0,
+      "grid": 8
+    },
+    "local_16": {
+      "bins": 0,
+      "grid": 16
+    },
+    "hist_8_local_8": {
+      "bins": 8,
+      "grid": 8
+    },
+    "hist_8_local_16": {
+      "bins": 8,
+      "grid": 16
+    },
+    "hist_16_local_8": {
+      "bins": 16,
+      "grid": 8
+    },
+    "hist_16_local_16": {
+      "bins": 16,
+      "grid": 16
+    },
+    "hist_32_local_8": {
+      "bins": 32,
+      "grid": 8
+    },
+    "hist_32_local_16": {
+      "bins": 32,
+      "grid": 16
+    }
+  }
+}
